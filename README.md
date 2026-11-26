@@ -368,7 +368,7 @@ All data stored **on your device only** using Chrome's storage API:
 1. **Check Logs:** Settings → View Logs → Download Logs
 2. **Update:** Ensure you have the latest version
 3. **Report:** [Leave feedback on Chrome Store](https://chromewebstore.google.com/detail/mpdggjbngdhfmkojnemnfpmbbpjkknjo/reviews)
-4. **Email:** flowextractapi@outlook.com (include logs)
+4. **Email:** support@flowextractapi.com (include logs)
 </details>
 
 ---
@@ -378,7 +378,7 @@ All data stored **on your device only** using Chrome's storage API:
 ### Need Help?
 
 - 🌐 **Chrome Store:** [Leave a review or question](https://chromewebstore.google.com/detail/mpdggjbngdhfmkojnemnfpmbbpjkknjo/reviews)
-- 📧 **Email:** flowextractapi@outlook.com
+- 📧 **Email:** support@flowextractapi.com
 - 📺 **Tutorial:** [Watch on YouTube](https://youtu.be/zIM589Jm5cc)
 - 🐛 **Bug Reports:** [GitHub Issues](https://github.com/FlowExtractAPI/zoom-video-downloader/issues)
 
@@ -500,7 +500,7 @@ If you find this extension helpful:
 
 ---
 
-[Install Extension](https://chromewebstore.google.com/detail/mpdggjbngdhfmkojnemnfpmbbpjkknjo) • [Privacy Policy](https://raw.githubusercontent.com/FlowExtractAPI/zoom-video-downloader/main/privacy-policy.txt) • [Support](mailto:flowextractapi@outlook.com) • [Tutorial](https://youtu.be/zIM589Jm5cc)
+[Install Extension](https://chromewebstore.google.com/detail/mpdggjbngdhfmkojnemnfpmbbpjkknjo) • [Privacy Policy](https://raw.githubusercontent.com/FlowExtractAPI/zoom-video-downloader/main/privacy-policy.txt) • [Support](mailto:support@flowextractapi.com) • [Tutorial](https://youtu.be/zIM589Jm5cc)
 
 
 </div>
