@@ -279,7 +279,7 @@ BY INSTALLING THIS EXTENSION, YOU:
 27. CONTACT
 
 Questions about these terms?
-- GitHub: https://github.com/yourusername/zoom-video-downloader
+- GitHub: https://github.com/FlowExtractAPI/zoom-video-downloader
 - Email: support@flowextractapi.com
 - Issues: GitHub Issues page
 
